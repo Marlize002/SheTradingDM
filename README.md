@@ -1,0 +1,2 @@
+# SheTradingDM
+crypto-research-notes
